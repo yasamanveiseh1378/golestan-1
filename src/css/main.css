@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: vaziri;
+  src: url(../font/fa/Vazir.eot), url(../font/fa/Vazir.ttf),
+    url(../font/fa/Vazir.woff), url(../font/fa/Vazir.woff2);
+}
+
+@font-face {
+  font-family: vazirinumber;
+  src: url(../font/fa/Vazir-Bold-FD-WOL.ttf);
+}
+
+:root {
+  --font-family: vaziri;
+  --number: vazirinumber;
+}
+
+@theme {
+  
+  --font-vaziri: vaziri;
+  --font-number: vazirinumber;
+  --breakpoint-desktop:1024px;
+  --breakpoint-mobile:340px;
+}
